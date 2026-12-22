@@ -104,7 +104,7 @@ Requires **Python 3.10+**. For first-time setup on Windows (WSL) or macOS, see t
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/elonaelon000/tirana-deal-finder.git
+git clone https://github.com/elonatarja/tirana-deal-finder.git
 cd tirana-deal-finder
 ```
 
